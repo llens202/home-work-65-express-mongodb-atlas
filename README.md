@@ -147,7 +147,7 @@ home-work-65-express-mongodb-atlas/
 ### 1. Клонування репозиторію
 
 ```bash
-git clone https://github.com/llens202/home-work-65-express-mongodb-atlas.git
+git clone https://github.com/llens202/home-work-65-express-mongodb-atlas
 ```
 
 Перейди до папки проєкту:
